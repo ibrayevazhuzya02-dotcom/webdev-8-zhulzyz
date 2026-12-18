@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}TourKZ{% endblock %}</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f7f4;
+            color: #26352d;
+        }
+
+        header {
+            background: #174d38;
+            padding: 20px 8%;
+            color: white;
+        }
+
+        header h2 {
+            margin: 0 0 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 25px;
+        }
+
+        nav a:hover {
+            color: #bce4a8;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+            min-height: 400px;
+        }
+
+        .hero {
+            background: #e0eddf;
+            padding: 45px;
+            border-radius: 15px;
+        }
+
+        .card {
+            background: white;
+            padding: 22px;
+            margin: 15px 0;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px #00000010;
+        }
+
+        footer {
+            background: #174d38;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>TourKZ</h2>
+
+    <nav>
+        <a href="{% url 'home' %}">Басты бет</a>
+        <a href="{% url 'tours' %}">Турлар</a>
+        <a href="{% url 'guides' %}">Гидтер</a>
+        <a href="{% url 'contacts' %}">Байланыс</a>
+    </nav>
+</header>
+
+<main>
+    {% block content %}
+    {% endblock %}
+</main>
+
+<footer>
+    <p>© 2026 TourKZ. Қазақстанды бірге аралайық!</p>
+</footer>
+
+</body>
+</html>

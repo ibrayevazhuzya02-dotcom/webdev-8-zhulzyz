@@ -1,0 +1,20 @@
+{% extends 'pages/base.html' %}
+
+{% block title %}Басты бет | TourKZ{% endblock %}
+
+{% block content %}
+
+<div class="hero">
+    <h1>{{ project_name }}</h1>
+    <p>{{ description }}</p>
+</div>
+
+<h2>Біздің мүмкіндіктеріміз</h2>
+
+{% for feature in features %}
+    <div class="card">
+        <h3>{{ feature }}</h3>
+    </div>
+{% endfor %}
+
+{% endblock %}
