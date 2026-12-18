@@ -1,0 +1,22 @@
+{% extends 'pages/base.html' %}
+
+{% block title %}404 | TourKZ{% endblock %}
+
+{% block content %}
+
+<div class="hero" style="text-align: center; padding: 70px 20px;">
+    <h1 style="font-size: 90px; color: #174d38;">404</h1>
+
+    <h2>Бет табылмады</h2>
+
+    <p>Кешіріңіз, сіз іздеген бет табылмады.</p>
+
+    <a href="{% url 'home' %}"
+       style="background: #174d38; color: white;
+       padding: 12px 25px; text-decoration: none;
+       border-radius: 8px;">
+        Басты бетке оралу
+    </a>
+</div>
+
+{% endblock %}
